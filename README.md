@@ -4,7 +4,8 @@ Guia digital de boas-vindas para os novos alunos de **Análise e Desenvolvimento
 
 **Acesse o site:** https://lucineialu.github.io/ConectaAds/
 
-![Prévia do site](imagens/previa-site.png)
+![Prévia do site](<img width="1145" height="892" alt="image" src="https://github.com/user-attachments/assets/623a65c8-9379-4ae0-86c0-0fc525d5dd1b" />
+)
 
 ## Sobre o projeto
 
