@@ -1,5 +1,7 @@
 # CONECTA ADS 2027 | Guia do Calouro
 
+"Criado por quem já esteve no seu lugar, para quem está começando agora."
+
 Guia digital de boas-vindas para os novos alunos de **Análise e Desenvolvimento de Sistemas** da Faculdade Senac Contagem, criado por alunos veteranos para quem está começando e nunca teve contato com a área de TI.
 
 **Acesse o site:** https://lucineialu.github.io/ConectaAds/
