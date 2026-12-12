@@ -8,9 +8,44 @@ Guia digital de boas-vindas para os novos alunos de **Análise e Desenvolvimento
 
 ## Sobre o projeto
 
+O ConectaADS é um projeto acadêmico desenvolvido
+para acolher e orientar os novos estudantes do
+curso de Análise e Desenvolvimento de Sistemas
+(ADS) da Faculdade Senac Contagem.
+
+A iniciativa surgiu durante o primeiro período
+da graduação, a partir de uma proposta de criar
+uma experiência de recepção para os calouros
+ingressantes em fevereiro de 2027.
+
+O objetivo é tornar o primeiro contato com a
+faculdade e com a área de Tecnologia da Informação
+mais acessível, acolhedor e interativo.
+
+O ConectaADS busca ser uma ponte entre os
+estudantes que estão começando sua jornada
+acadêmica e aqueles que já vivenciaram os
+primeiros desafios da graduação.
+
 Quem chega ao curso sem experiência em tecnologia costuma achar as matérias assustadoras e desconectadas. O CONECTA ADS apresenta o primeiro período de forma leve, mostra como as seis Unidades Curriculares se conectam e reúne dicas, notícias e canais úteis para os calouros.
 
 Projeto desenvolvido como atividade proposta pelo professor para receber a próxima turma de ADS.
+
+## 💡 A Proposta
+
+Ingressar na faculdade é uma experiência
+marcada por expectativas, descobertas e dúvidas.
+
+Para quem está começando na área de tecnologia,
+esse momento pode trazer ainda mais desafios.
+
+Pensando nisso, nasceu o ConectaADS!
+
+Um espaço digital criado por estudantes
+para estudantes, reunindo informações,
+orientações e experiências que ajudam
+a tornar essa jornada mais tranquila.
+
 
 ## O que você encontra no site
 
@@ -30,6 +65,29 @@ Projeto desenvolvido como atividade proposta pelo professor para receber a próx
 - **Novidades:** notícias, reels e eventos do Senac Minas, com links para as fontes oficiais.
 - **Canais Senac:** contatos, endereço, Área do aluno, AVA e bibliotecas digitais.
 - **Dúvidas frequentes** com busca e filtros.
+
+## 👥 Público-Alvo
+
+Estudantes ingressantes no curso de
+Análise e Desenvolvimento de Sistemas
+da Faculdade Senac Contagem.
+
+O portal também poderá servir como
+material de apoio para estudantes
+de outros períodos.
+
+## 🌟 Diferencial do Projeto
+
+O ConectaADS vai além de uma página
+informativa.
+
+Sua proposta é criar um ambiente de
+acolhimento, compartilhamento de
+conhecimento e integração acadêmica.
+
+O projeto valoriza a experiência dos
+próprios estudantes como ferramenta
+para ajudar quem está começando.
 
 ## Acessibilidade
 
@@ -58,6 +116,14 @@ O site inclui alternância entre tema claro e escuro, ajuste do tamanho do texto
 
 Datas, valores, vagas e regras mudam a cada semestre. Para informações oficiais, consulte o site do Senac Minas (https://mg.senac.br) e a coordenação do curso. As notícias do site têm link para as fontes originais.
 
+O ConectaADS é um projeto acadêmico
+estudantil e não representa um canal
+oficial da Faculdade Senac Contagem
+ou do Senac Minas.
+
+Informações institucionais devem ser
+confirmadas nos canais oficiais.
+
 ## Autoria
 
 Feito por **Lucinéia Rodrigues e Tiago do Carmo**, alunos do 1º período de Análise e Desenvolvimento de Sistemas da Faculdade Senac Contagem.
@@ -70,4 +136,16 @@ Ano:** 2026**
 
 Notícias, vídeos e informações institucionais pertencem ao Senac Minas e aos respectivos autores. Imagens: [Site oficial Senac Minas: https://mg.senac.br/].
 
+## 💙 Mensagem Final
+
+"A tecnologia conecta sistemas.
+O conhecimento conecta pessoas."
+
+O ConectaADS nasceu para mostrar que
+ninguém precisa começar sua jornada
+na tecnologia sozinho.
+
+Seja bem-vindo ao mundo de ADS!
+
+**ConectaADS: sua jornada começa aqui! 🚀**
 
