@@ -61,7 +61,7 @@ Datas, valores, vagas e regras mudam a cada semestre. Para informações oficiai
 ## Autoria
 
 Feito por **Lucinéia Rodrigues e Tiago do Carmo**, alunos do 1º período de Análise e Desenvolvimento de Sistemas da Faculdade Senac Contagem.
-LinkedIn: https://www.linkedin.com/in/lucineia-rodrigues-da-silva-572701274
+LinkedIn: https://www.linkedin.com/in/lucineia-rodrigues-da-silva
 LinkedIn: www.linkedin.com/in/tiago-do-carmo-rodrigues
 Ano:** 2026** 
 > Projeto acadêmico feito por alunos. Não substitui o site oficial do [Senac em Minas](https://mg.senac.br).
