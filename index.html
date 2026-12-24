@@ -179,18 +179,20 @@ footer{background:#102747;color:white;padding:38px 0}.foot{display:flex;justify-
 @media print{header,.actions,.quiz-next{display:none!important}.hero{print-color-adjust:exact}.card,.unit,.tip{break-inside:avoid}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
-.photo-strip{padding:30px 0 12px;background:#fff}.photo-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:16px}.photo-card{margin:0;overflow:hidden;border-radius:17px;background:#eef3fa;border:1px solid var(--line);box-shadow:var(--shadow)}.photo-card img{display:block;width:100%;height:220px;object-fit:cover;transition:transform .35s}.photo-card:hover img{transform:scale(1.035)}.photo-card figcaption{padding:12px 15px;color:#43516a;font-size:.8125rem;font-weight:700}.photo-card figcaption a{display:block;margin-top:3px;font-size:.75rem;font-weight:500;color:var(--muted);text-decoration:none}.photo-card figcaption a:hover{text-decoration:underline}.photo-intro{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:16px}.photo-intro h2{margin:0;font-size:1.0625rem;color:var(--navy)}.photo-intro span{font-size:.75rem;color:var(--muted)}
+.photo-strip{padding:30px 0 12px;background:#fff}.photo-carousel{overflow:hidden}.photo-grid{display:flex;transition:transform .6s ease}.photo-card{flex:0 0 100%;margin:0;overflow:hidden;border-radius:17px;background:#eef3fa;border:1px solid var(--line);box-shadow:var(--shadow)}.photo-card img{display:block;width:100%;height:clamp(220px,38vw,380px);object-fit:cover;transition:transform .35s}.photo-card:hover img{transform:scale(1.035)}.photo-card figcaption{padding:12px 15px;color:#43516a;font-size:.8125rem;font-weight:700}.photo-card figcaption a{display:block;margin-top:3px;font-size:.75rem;font-weight:500;color:var(--muted);text-decoration:none}.photo-card figcaption a:hover{text-decoration:underline}.photo-intro{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:16px}.photo-intro h2{margin:0;font-size:1.0625rem;color:var(--navy)}.photo-intro span{font-size:.75rem;color:var(--muted)}.photo-carousel-controls{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin-top:12px}.photo-carousel-controls button{min-height:40px;padding:8px 13px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font:inherit;font-size:.8125rem;font-weight:700;cursor:pointer}.photo-carousel-controls button:hover{border-color:#91b0df;background:#edf4ff}.photo-slide-status{min-width:72px;text-align:center;color:var(--muted);font-size:.8125rem}
 .photo-card-button{display:block;width:100%;margin:0;padding:0;border:0;background:#eef3fa;cursor:zoom-in}
-.photo-card-button img{height:220px}
-@media(max-width:700px){.photo-grid{grid-template-columns:1fr}.photo-card img{height:210px}.photo-intro{align-items:flex-start;flex-direction:column;gap:4px}}
+.photo-card-button img{height:clamp(220px,38vw,380px)}
+@media(max-width:700px){.photo-card-button img{height:210px}.photo-intro{align-items:flex-start;flex-direction:column;gap:4px}}
 
-.senac-links{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.senac-link{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:22px;background:#fff;border:1px solid var(--line);border-radius:16px;text-decoration:none;color:var(--ink);box-shadow:0 5px 20px rgba(20,43,80,.035);transition:.2s}.senac-link:hover{transform:translateY(-3px);border-color:#b8cbed;box-shadow:var(--shadow)}.senac-link .icon{margin:0}.senac-link h3{margin:0;font-size:1.0625rem}.senac-link p{margin:0;color:var(--muted);font-size:.8125rem}.senac-link .go{margin-top:auto;color:var(--blue);font-size:.8125rem;font-weight:800}.senac-note{margin-top:17px;color:var(--muted);font-size:.75rem}
+.senac-links{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.senac-link{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:22px;background:#fff;border:1px solid var(--line);border-radius:16px;text-decoration:none;color:var(--ink);box-shadow:0 5px 20px rgba(20,43,80,.035);transition:.2s}.senac-link:hover{transform:translateY(-3px);border-color:#b8cbed;box-shadow:var(--shadow)}.senac-link .icon{margin:0}.senac-link h3{margin:0;font-size:1.0625rem}.senac-link p{margin:0;color:var(--muted);font-size:.8125rem}.senac-link .go{margin-top:auto;color:var(--blue);font-size:.8125rem;font-weight:800}.senac-note{margin-top:17px;color:var(--muted);font-size:.75rem}
 .senac-location{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px;align-items:stretch;margin:0 0 24px;padding:20px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.senac-location h3{margin:0 0 12px;font-size:1.125rem}.senac-location address{margin:0 0 14px;color:var(--muted);font-size:.9375rem;font-style:normal;line-height:1.6}.senac-location a{color:var(--blue);font-weight:750}.senac-map{display:block;width:100%;min-height:300px;height:100%;border:0;border-radius:11px}
-.ads-promo{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.8fr);gap:24px;align-items:center;margin:0 0 26px;padding:24px;border-radius:16px;background:linear-gradient(120deg,#0757b8,#12a8e8);color:#fff}.ads-promo h3{margin:0 0 10px;font-size:1.375rem}.ads-promo p{margin:8px 0;line-height:1.5}.ads-promo .promo-institution{font-size:.8125rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#d9f3ff}.ads-promo .promo-price{font-size:clamp(1.75rem,4vw,2.5rem);font-weight:900;line-height:1.1}.ads-promo .promo-note{font-size:.8125rem;color:#e2f4ff}.ads-promo .promo-contact{font-size:.875rem}.ads-promo a{color:inherit}.ads-promo .promo-cta{display:inline-flex;min-height:44px;align-items:center;justify-content:center;margin-top:8px;padding:10px 15px;border-radius:9px;background:#fff;color:#12366d;font-weight:800;text-decoration:none}.ads-promo .promo-cta:hover{background:#e8f4ff}
+.ads-promo{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.8fr);gap:24px;align-items:center;margin:0 0 26px;padding:24px;border-radius:16px;background:linear-gradient(120deg,#0757b8,#12a8e8);color:#fff}.ads-promo h3{margin:0 0 10px;font-size:1.375rem}.ads-promo p{margin:8px 0;line-height:1.5}.ads-promo .promo-institution{font-size:.8125rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#d9f3ff}.ads-promo .promo-price{font-size:clamp(1.75rem,4vw,2.5rem);font-weight:900;line-height:1.1}.ads-promo .promo-note{font-size:.8125rem;color:#e2f4ff}.ads-promo .promo-contact{font-size:.875rem}.ads-promo a{color:inherit}.promo-actions{display:flex;flex-wrap:wrap;gap:10px}.ads-promo .promo-cta{display:inline-flex;min-height:44px;align-items:center;justify-content:center;margin-top:8px;padding:10px 15px;border-radius:9px;background:#fff;color:#12366d;font-weight:800;text-decoration:none}.ads-promo .promo-cta.secondary{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.72);color:#fff}.ads-promo .promo-cta:hover{background:#e8f4ff}.ads-promo .promo-cta.secondary:hover{background:rgba(255,255,255,.22)}
+.course-info{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(150px,.55fr));gap:12px;margin:0 0 26px}.course-info-card{min-width:0;padding:18px;border:1px solid var(--line);border-radius:14px;background:#fff}.course-info-card strong{display:block;margin-bottom:4px;font-size:.6875rem;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}.course-info-card span{display:block;font-size:.9375rem;font-weight:800;color:var(--ink);line-height:1.45}
+.hero .hero-content{max-width:1120px}.hero-overview{margin-top:34px}.hero-overview .ads-promo{margin-bottom:14px}.hero-overview .course-info{margin-bottom:0}
 .senac-contacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 24px}.senac-contact{min-width:0;padding:18px;background:#fff;border:1px solid var(--line);border-radius:14px}.senac-contact h4{margin:0 0 10px;font-size:1rem}.senac-contact p{margin:7px 0;color:var(--muted);font-size:.875rem;line-height:1.5}.senac-contact a{color:var(--blue);font-weight:700;overflow-wrap:anywhere}.senac-contact ul{margin:5px 0 0;padding-left:20px;color:var(--muted);font-size:.875rem;line-height:1.7}
 .campus-photo{margin:0 0 24px;overflow:hidden;border:1px solid var(--line);border-radius:17px;background:#fff;box-shadow:var(--shadow)}.campus-photo img{display:block;width:100%;height:clamp(220px,38vw,380px);object-fit:cover;object-position:center 55%}.campus-photo figcaption{padding:10px 15px;color:#43516a;font-size:.875rem;font-weight:700}
 .quick-contact{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 24px}.quick-contact-card{display:flex;min-height:138px;flex-direction:column;gap:7px;padding:18px;border:1px solid #d4e2f7;border-radius:14px;background:#edf4ff;text-decoration:none;color:var(--ink)}.quick-contact-card:hover{transform:translateY(-2px);border-color:#91b0df;box-shadow:var(--shadow)}.quick-contact-card .quick-icon{font-size:1.35rem}.quick-contact-card strong{font-size:.9375rem}.quick-contact-card span{color:var(--muted);font-size:.8125rem;line-height:1.45}.quick-contact-card b{margin-top:auto;color:var(--blue);font-size:.8125rem}
-@media(max-width:700px){.senac-links,.senac-location,.ads-promo{grid-template-columns:1fr}.senac-contacts{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-contact{grid-template-columns:repeat(2,minmax(0,1fr))}.senac-map{height:320px}}
+@media(max-width:700px){.senac-links,.senac-location,.ads-promo{grid-template-columns:1fr}.course-info{grid-template-columns:1fr}.senac-contacts{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-contact{grid-template-columns:repeat(2,minmax(0,1fr))}.senac-map{height:320px}}
 @media(max-width:480px){.senac-contacts,.quick-contact{grid-template-columns:1fr}}
 .student-tips-section{padding:38px 0 55px;background:#071a38;color:#f7faff}
 .student-tips-section .wrap{width:min(1235px,calc(100% - 64px))}
@@ -265,6 +267,8 @@ header.controls-open .accessibility-reopen{display:none}
 :root[data-theme="dark"] .campus-photo figcaption{color:var(--muted)}
 :root[data-theme="dark"] .quick-contact-card{background:#24364b;border-color:#39495e}
 :root[data-theme="dark"] .quick-contact-card:hover{border-color:#6f94c8}
+:root[data-theme="dark"] .photo-carousel-controls button{background:#1b293b;border-color:var(--line);color:var(--ink)}
+:root[data-theme="dark"] .photo-carousel-controls button:hover{background:#293b52;border-color:#6f94c8;color:var(--ink)}
 :root[data-theme="dark"] .skip-link{background:#1b293b;color:#fff}
 .first-month{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}.practical-card{padding:18px;border:1px solid var(--line);border-radius:14px;background:#fff}.practical-card h3{margin:0 0 8px;font-size:.9375rem}.practical-card p,.practical-card li{color:var(--muted);font-size:.8125rem}.practical-card p{margin:0}.practical-card ul{margin:8px 0 0;padding-left:18px}.practical-card a{color:var(--blue);font-weight:800}.practical-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
 :root[data-theme="dark"] .practical-card{background:#1b293b;border-color:var(--line)}
@@ -289,6 +293,7 @@ header.controls-open .accessibility-reopen{display:none}
 .news-image-button{display:block;width:calc(100% + 44px);margin:-22px -22px 16px;padding:0;border:0;background:#e8eef7;cursor:zoom-in;overflow:hidden}
 .news-image-button .news-feature-image{width:100%;height:180px;margin:0}
 .news-image-button:focus-visible{outline-offset:-4px}
+.news-service-visual{display:flex;width:calc(100% + 44px);height:180px;margin:-22px -22px 16px;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,#0757b8,#12a8e8);color:#fff;text-align:center}.news-service-visual span{font-size:2.5rem}.news-service-visual strong{font-size:1.0625rem}.news-service-visual small{font-size:.75rem}
 .news-lightbox{width:min(920px,calc(100vw - 28px));max-height:calc(100vh - 28px);padding:0;border:0;border-radius:16px;background:#fff;box-shadow:0 24px 80px rgba(0,0,0,.38);overflow:hidden}
 .news-lightbox::backdrop{background:rgba(7,17,31,.82)}
 .news-lightbox-close{position:absolute;top:12px;right:12px;z-index:2;width:44px;height:44px;border:1px solid rgba(255,255,255,.5);border-radius:50%;background:rgba(16,39,71,.88);color:#fff;font-size:1.35rem;cursor:pointer}
@@ -304,7 +309,7 @@ header.controls-open .accessibility-reopen{display:none}
 .ads-blog-card>span{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:10px;background:var(--blue);color:#fff;font-size:.75rem;font-weight:900}
 .ads-blog-card h3{margin:0 0 5px;font-size:.9375rem}
 .ads-blog-card p{margin:0;color:var(--muted);font-size:.8125rem}
-.news-shortcuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+.news-shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
 .news-shortcuts a{display:flex;flex-direction:column;gap:5px;min-height:110px;padding:16px;border:1px solid #d4e2f7;border-radius:14px;background:#edf4ff;color:var(--ink);text-decoration:none}
 .news-shortcuts a:hover{transform:translateY(-2px);border-color:#91b0df;box-shadow:var(--shadow)}
 .news-shortcuts strong{font-size:.875rem}
@@ -372,7 +377,7 @@ header.controls-open .accessibility-reopen{display:none}
 <div class="eyebrow">Sua jornada começa aqui · 2027</div>
 <h1 id="inicio-titulo" tabindex="-1">O futuro da tecnologia <span>começa com você.</span></h1>
 <p>Seja bem-vindo(a) ao curso de Análise e Desenvolvimento de Sistemas. Explore, experimente e descubra quantas possibilidades existem no universo da tecnologia.</p>
-<div class="actions"><a class="btn primary" href="#curso">Conhecer o curso <span aria-hidden="true">→</span></a><a class="btn ghost" href="#desafio">Experimentar um desafio</a></div>
+<nav class="actions" aria-label="Atalhos principais"><a class="btn primary" href="#curso">Conhecer ADS <span aria-hidden="true">→</span></a><a class="btn ghost" href="https://mg.senac.br/web/guest/vestibular-continuo" target="_blank" rel="noopener noreferrer">Matricule-se ↗</a><a class="btn ghost" href="https://ambienteacademico.mg.senac.br/Login" target="_blank" rel="noopener noreferrer">Área do aluno ↗</a></nav>
 <div class="boot-terminal" role="region" aria-label="Inicialização da turma 2027">
 <pre><span class="command">$ conecta --iniciar turma=2027</span>
 <span class="loading">› carregando 1º período...</span>
@@ -387,13 +392,34 @@ header.controls-open .accessibility-reopen{display:none}
 <span class="command">$ </span><span class="boot-cursor" aria-hidden="true"></span></pre>
 </div>
 <div class="hero-note">UM GUIA DE BOAS-VINDAS CRIADO POR ALUNOS VETERANOS PARA QUEM ESTÁ COMEÇANDO.</div>
+<div class="hero-overview" aria-label="Resumo da graduação em Análise e Desenvolvimento de Sistemas">
+<article class="ads-promo" aria-labelledby="hero-ads-promo-title">
+<div><p class="promo-institution">Faculdade Senac de Tecnologia e Inovação</p><h3 id="hero-ads-promo-title">Graduação em Análise e Desenvolvimento de Sistemas</h3><p>Formação em 2 anos e meio, com infraestrutura de ponta e laboratórios modernos para impulsionar seu futuro profissional.</p></div>
+<div><p class="promo-price">6x de R$ 400*</p><p class="promo-note">*Valor referente ao semestre, conforme o material de divulgação recebido. Consulte o Senac para confirmar valores, condições e vigência da oferta.</p><div class="promo-actions"><a class="promo-cta" href="https://mg.senac.br/web/guest/vestibular-continuo" target="_blank" rel="noopener noreferrer">Matricule-se agora ↗</a><a class="promo-cta secondary" href="documentos/edital-processo-seletivo-continuo.pdf" target="_blank" rel="noopener" download="edital-processo-seletivo-continuo.pdf">Baixar edital 2027 (PDF) ↓</a></div><p class="promo-contact">Informações: <a href="tel:+553130578600">(31) 3057-8600</a> · <a href="tel:+558007244440">0800 724 4440</a></p></div>
+</article>
+<div class="course-info" aria-label="Informações sobre o curso e os horários de aula">
+<div class="course-info-card"><strong>Curso</strong><span>Análise e Desenvolvimento de Sistemas</span></div>
+<div class="course-info-card"><strong>Local das aulas</strong><span>Contagem</span></div>
+<div class="course-info-card"><strong>Período de aulas</strong><span>03/02/2027 a 17/07/2029</span></div>
+<div class="course-info-card"><strong>Horário · Noite</strong><span>18:55 às 22:30</span></div>
+<div class="course-info-card"><strong>Duração</strong><span>2000h</span></div>
+</div>
+</div>
 </div></section>
 <section class="photo-strip" aria-labelledby="photo-title"><div class="wrap">
 <div class="photo-intro"><h2 id="photo-title">Aprender, experimentar e criar juntos.</h2><span>Um pouco do universo que espera por você em ADS.</span></div>
-<div class="photo-grid">
+<div class="photo-carousel" id="photoCarousel" role="region" aria-label="Galeria de imagens" aria-roledescription="carrossel">
+<div class="photo-grid" id="photoTrack" aria-live="off">
 <figure class="photo-card"><button class="photo-card-button" type="button" aria-label="Ampliar imagem: Aprendizado na prática"><img src="imagens/aprendizado-pratica.jpg" alt="Estudantes colaborando em uma atividade prática de tecnologia em laboratório" loading="lazy" decoding="async" width="1500" height="1000"></button><figcaption>Aprendizado na prática</figcaption></figure>
 <figure class="photo-card"><button class="photo-card-button" type="button" aria-label="Ampliar imagem: Redes e conectividade"><img src="imagens/uc3-redes.png" alt="Estudantes conectando equipamentos em uma aula de redes de computadores" loading="lazy" decoding="async" width="800" height="600"></button><figcaption>Redes e conectividade</figcaption></figure>
 <figure class="photo-card"><button class="photo-card-button" type="button" aria-label="Ampliar imagem: Programação e criação"><img src="imagens/programacao-criacao.png" alt="Monitor exibindo código em um ambiente de programação" loading="lazy" decoding="async" width="1200" height="800"></button><figcaption>Programação e criação</figcaption></figure>
+</div>
+<div class="photo-carousel-controls" role="group" aria-label="Controles da galeria de imagens">
+<button id="photoPrevious" type="button" aria-label="Imagem anterior">← Anterior</button>
+<span class="photo-slide-status" id="photoSlideStatus" aria-live="off">1 de 3</span>
+<button id="photoNext" type="button" aria-label="Próxima imagem">Próxima →</button>
+<button id="photoPause" type="button" aria-label="Pausar troca automática">Pausar</button>
+</div>
 </div></div></section>
 <section id="curso"><div class="wrap">
 <div class="section-head"><div class="kicker">Primeiros passos</div><h2>O que é ADS?</h2><p>Análise e Desenvolvimento de Sistemas é uma área da tecnologia voltada a compreender necessidades, planejar soluções e desenvolver sistemas e aplicações que ajudam a resolver problemas do cotidiano.</p></div>
@@ -578,7 +604,6 @@ else:
 <article class="tip"><div class="icon" aria-hidden="true">🌱</div><div><h3>Respeite seu ritmo</h3><p>Você não precisa aprender tudo de uma vez. A evolução acontece passo a passo.</p></div></article>
 <article class="tip"><div class="icon" aria-hidden="true">🔐</div><div><h3>Cuide da segurança digital</h3><p>Proteja suas senhas, seus dados pessoais e tenha atenção a links e arquivos desconhecidos.</p></div></article>
 </div>
-<div class="practical-actions"><a class="btn primary" href="https://ambienteacademico.mg.senac.br/Login" target="_blank" rel="noopener noreferrer">Acessar Área do aluno ↗</a><a class="btn ghost" style="color:var(--blue);border-color:#aebed6" href="https://ava.mg.senac.br/edu/" target="_blank" rel="noopener noreferrer">Acessar o AVA ↗</a></div>
 </div></section>
 <section id="perfil-ads" class="profile-section"><div class="wrap">
 <div class="section-head"><div class="kicker">Descubra seu caminho</div><h2>Será que ADS é para mim?</h2><p>Responda ao teste rápido e veja quais áreas da tecnologia podem combinar melhor com seu perfil.</p></div>
@@ -670,21 +695,19 @@ else:
 <section id="novidades" class="news-section"><div class="wrap">
 <div class="section-head"><div class="kicker">Conteúdos e oportunidades</div><h2>Novidades para quem estuda tecnologia</h2><p>Notícias oficiais do Senac Minas, dicas práticas de ADS e caminhos para participar de projetos, eventos e oportunidades profissionais.</p></div>
 <div class="news-feature-grid">
-<article class="news-feature"><button class="news-image-button" type="button" aria-label="Ampliar imagem: Faculdade Senac Contagem"><img class="news-feature-image" src="imagens/noticia-ads-contagem.jpg" alt="Faculdade Senac Contagem"></button><span class="news-tag">Notícia · 05/01/2026</span><h3>Faculdade Senac Contagem lança curso superior em ADS</h3><p>A graduação tecnológica tem duração de dois anos e prepara estudantes com laboratórios modernos, desenvolvimento prático e acesso a conteúdos do ecossistema Cisco.</p><a href="https://senac-mg-teste.seatecnologia.com.br/web/comunicacao/w/faculdade-senac-contagem-lan%C3%A7a-curso-superior-de-an%C3%A1lise-e-desenvolvimento-de-sistemas" target="_blank" rel="noopener noreferrer">Ler a notícia completa ↗</a></article>
+<article class="news-feature"><button class="news-image-button" type="button" aria-label="Ampliar imagem: Participação do Senac no HackTown"><img class="news-feature-image" src="imagens/hacktown-senac.jpg" alt="Participação do Senac no HackTown"></button><span class="news-tag">Evento · 01/09/2026</span><h3>Senac no HackTown, em Santa Rita do Sapucaí</h3><p>O Sistema Fecomércio MG levou tecnologia, inovação e educação ao festival. Na unidade móvel de TI e Gestão, o público participou de oficinas sobre realidade virtual, inteligência artificial, música, robótica e criação digital.</p><a href="https://mg.senac.br/web/comunicacao/w/sistema-fecom%C3%A9rcio-mg-sesc-senac-e-sindicatos-empresariais-leva-inova%C3%A7%C3%A3o-tecnologia-educa%C3%A7%C3%A3o-gastronomia-e-cultura-ao-hacktown-em-santa-rita-do-sapuca%C3%AD?redirect=%2Fweb%2Fcomunicacao" target="_blank" rel="noopener noreferrer">Conhecer a participação no HackTown ↗</a></article>
 <article class="news-feature"><button class="news-image-button" type="button" aria-label="Ampliar imagem: Estudantes participando do SenacTec"><img class="news-feature-image" src="imagens/noticia-senactec.jpg" alt="Estudantes participando de atividade do SenacTec"></button><span class="news-tag">Notícia · 16/03/2026</span><h3>SenacTec mobiliza jovens em três cidades mineiras</h3><p>Bootcamps em Itajubá, Uberlândia e Pouso Alegre aproximam estudantes da rede pública da programação, da lógica e das oportunidades profissionais em TI.</p><a href="https://mg.senac.br/web/comunicacao/w/senactec-mobiliza-jovens-em-tr%C3%AAs-cidades-mineiras-e-fortalece-forma%C3%A7%C3%A3o-de-talentos-em-tecnologia" target="_blank" rel="noopener noreferrer">Conhecer o SenacTec ↗</a></article>
 <article class="news-feature"><button class="news-image-button" type="button" aria-label="Ampliar imagem: Carreta de TI e Gestão do Senac"><img class="news-feature-image" src="imagens/noticia-carreta-ti.jpg" alt="Carreta de Tecnologia da Informação e Gestão do Senac"></button><span class="news-tag">Notícia · 19/05/2026</span><h3>Senac inaugura a Carreta de TI e Gestão</h3><p>A unidade móvel leva oficinas, tecnologia inovadora e capacitação profissional a diferentes regiões de Minas Gerais por meio de experiências práticas e imersivas.</p><a href="https://mg.senac.br/web/comunicacao/w/senac-inaugura-carreta-de-ti-e-gest%C3%A3o-e-amplia-acesso-%C3%A0-educa%C3%A7%C3%A3o-profissional-em-todo-o-estado" target="_blank" rel="noopener noreferrer">Ver a novidade oficial ↗</a></article>
 <article class="news-feature"><button class="news-image-button" type="button" aria-label="Ampliar imagem: Competições Senac 2026"><img class="news-feature-image" src="imagens/noticia-competicao-senac.jpg" alt="Competições Senac 2026"></button><span class="news-tag">Competição · 2026</span><h3>Aplicações Web e Mobile</h3><p>A Competição Senac reconheceu estudantes de Minas Gerais em desafios práticos de desenvolvimento web e mobile. A etapa estadual reuniu talentos de 28 unidades e premiou participantes da categoria.</p><a href="https://mg.senac.br/web/comunicacao/w/competi%C3%A7%C3%B5es-senac-reconhece-talentos-da-educa%C3%A7%C3%A3o-profissional-de-minas-gerais" target="_blank" rel="noopener noreferrer">Conhecer a competição ↗</a></article>
 <article class="news-feature"><button class="news-image-button" type="button" aria-label="Ampliar imagem: Rede de Carreiras do Senac"><img class="news-feature-image" src="imagens/rede-de-carreiras.jpg" alt="Rede de Carreiras do Senac"></button><span class="news-tag">Carreira</span><h3>Oriente seu caminho pela Rede de Carreiras</h3><p>Cadastre seu currículo, apresente seus conhecimentos e acompanhe oportunidades nas quais seu perfil possa se destacar. Use a plataforma para preparar seu histórico profissional desde o curso.</p><a href="https://www.rededecarreiras.com.br/" target="_blank" rel="noopener noreferrer">Acessar a Rede de Carreiras ↗</a></article>
-<article class="news-feature"><button class="news-image-button" type="button" aria-label="Ampliar imagem: Faculdade Senac em Contagem"><img class="news-feature-image" src="imagens/faculdade-senac-contagem.jpg" alt="Faculdade Senac em Contagem"></button><span class="news-tag">Reel · 04/03/2026</span><h3>Primeiro dia do curso de ADS em Contagem</h3><p>Os alunos mostraram suas expectativas sobre a graduação em Análise e Desenvolvimento de Sistemas e o que estão ansiosos para aprender. Confira o registro de Senac Minas.</p><a href="https://www.instagram.com/reel/DVeQP_AgJyG/" target="_blank" rel="noopener noreferrer">Assistir ao Reel no Instagram ↗</a></article>
+<article class="news-feature"><button class="news-image-button" type="button" aria-label="Ampliar imagem: Fachada da Faculdade Senac em Contagem"><img class="news-feature-image" src="imagens/noticia-ads-contagem.jpg" alt="Fachada azul e amarela da Faculdade Senac em Contagem"></button><span class="news-tag">Reel · 04/03/2026</span><h3>Primeiro dia do curso de ADS em Contagem</h3><p>Os alunos mostraram suas expectativas sobre a graduação em Análise e Desenvolvimento de Sistemas e o que estão ansiosos para aprender. Confira o registro de Senac Minas.</p><a href="https://www.instagram.com/reel/DVeQP_AgJyG/" target="_blank" rel="noopener noreferrer">Assistir ao Reel no Instagram ↗</a></article>
 <article class="news-feature"><button class="news-image-button" type="button" aria-label="Ampliar imagem: Estudo de algoritmos e programação"><img class="news-feature-image" src="imagens/uc5-algoritmos.png" alt="Estudo de algoritmos e programação"></button><span class="news-tag">Reel · 18/06/2026</span><h3>Cinco motivos para estudar Análise e Desenvolvimento de Sistemas</h3><p>O docente Marcus Cantarino apresenta cinco motivos para escolher ADS na Faculdade Senac em Contagem, onde tecnologia, prática e inovação se encontram.</p><a href="https://www.instagram.com/reel/DZvDhYbifYO/" target="_blank" rel="noopener noreferrer">Assistir ao Reel no Instagram ↗</a></article>
 <article class="news-feature"><button class="news-image-button" type="button" aria-label="Ampliar imagem: Ambiente de programação e criação"><img class="news-feature-image" src="imagens/programacao-criacao.png" alt="Ambiente de programação e criação"></button><span class="news-tag">Reel · 17/11/2026</span><h3>Do algoritmo à inteligência artificial</h3><p>Na graduação em ADS, você aprende na prática, com professores experientes de mercado e atividades que vão além da sala de aula. Saiba mais pelo telefone (31) 3057-8600 ou pela página oficial da graduação.</p><a href="https://www.instagram.com/reel/Df14arlAv9Y/" target="_blank" rel="noopener noreferrer">Assistir ao Reel no Instagram ↗</a><a href="https://conteudos.mg.senac.br/faculdadesenacdetecnologia" target="_blank" rel="noopener noreferrer">Conhecer o curso e fazer matrícula ↗</a></article>
-<article class="news-feature"><button class="news-image-button" type="button" aria-label="Ampliar imagem: Participação do Senac no HackTown"><img class="news-feature-image" src="imagens/hacktown-senac.jpg" alt="Participação do Senac no HackTown"></button><span class="news-tag">Evento · 01/09/2026</span><h3>Senac no HackTown, em Santa Rita do Sapucaí</h3><p>O Sistema Fecomércio MG levou tecnologia, inovação e educação ao festival. Na unidade móvel de TI e Gestão, o público participou de oficinas sobre realidade virtual, inteligência artificial, música, robótica e criação digital.</p><a href="https://mg.senac.br/web/comunicacao/w/sistema-fecom%C3%A9rcio-mg-sesc-senac-e-sindicatos-empresariais-leva-inova%C3%A7%C3%A3o-tecnologia-educa%C3%A7%C3%A3o-gastronomia-e-cultura-ao-hacktown-em-santa-rita-do-sapuca%C3%AD?redirect=%2Fweb%2Fcomunicacao" target="_blank" rel="noopener noreferrer">Conhecer a participação no HackTown ↗</a></article>
+<article class="news-feature"><div class="news-service-visual" role="img" aria-label="Ilustração de cursos e oportunidades da Faculdade Senac"><span aria-hidden="true">🎓</span><strong>Formação para cada etapa</strong><small>Cursos · carreira · especialização</small></div><span class="news-tag">Faculdade</span><h3>Serviços da Faculdade</h3><p>Do início de sua jornada profissional à especialização, encontre a oportunidade ideal entre a nossa variedade de programas.</p><a href="https://mg.senac.br/web/guest/w/faculdade-senac-contagem" target="_blank" rel="noopener noreferrer">Faculdade Senac em Minas - Contagem ↗</a></article>
 </div>
 <div class="news-shortcuts" aria-label="Atalhos para conteúdos oficiais do Senac">
 <a href="https://mg.senac.br/web/comunicacao" target="_blank" rel="noopener noreferrer"><strong>Notícias Senac Minas</strong><span>Acompanhe novidades institucionais ↗</span></a>
 <a href="https://mg.senac.br/web/comunicacao/eventos" target="_blank" rel="noopener noreferrer"><strong>Eventos</strong><span>Consulte a agenda oficial ↗</span></a>
-<a href="https://www.ead.senac.br/" target="_blank" rel="noopener noreferrer"><strong>Educação a distância</strong><span>Conheça cursos e capacitações online ↗</span></a>
-<a href="https://mg.senac.br/psg" target="_blank" rel="noopener noreferrer"><strong>Programa Senac de Gratuidade</strong><span>Confira critérios e oportunidades ↗</span></a>
 </div>
 <p class="news-disclaimer">As datas, inscrições e vagas podem mudar. Confirme sempre as informações nos canais oficiais do Senac Minas.</p>
 </div></section>
@@ -815,7 +838,7 @@ else:
 </div></section>
 
 <section id="senac" style="background:#fff"><div class="wrap">
-<div class="section-head"><div class="kicker">Acesse quando precisar</div><h2>Seus canais Senac</h2><p>Deixe estes endereços salvos para consultar informações da faculdade, sua vida acadêmica e as atividades de aprendizagem.</p></div>
+<div class="section-head"><div class="kicker">Links úteis</div><h2>Seus acessos de aluno Senac:</h2><p>Guarde estes endereços: você vai usar todos eles desde a primeira semana de aula.</p></div>
 <figure class="campus-photo"><img src="imagens/faculdade-senac-contagem.jpg" alt="Fachada da Faculdade Senac Contagem, com detalhes azuis e laranjas e a identificação Senac." loading="lazy"><figcaption>Faculdade Senac Contagem</figcaption></figure>
 <h3>Contato rápido</h3>
 <div class="quick-contact" aria-label="Canais rápidos de contato do Senac">
@@ -828,10 +851,6 @@ else:
 <div><h3>Onde fica o Senac Contagem</h3><address>Rua das Paineiras, 1300<br>Jardim Eldorado, Contagem – MG</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Senac+em+Contagem%2C+Rua+das+Paineiras%2C+1300%2C+Jardim+Eldorado%2C+Contagem%2C+MG" target="_blank" rel="noopener noreferrer">Ver rota no Google Maps ↗</a></p><p><a href="https://mg.senac.br/web/guest/w/contagem?unidade=26" target="_blank" rel="noopener noreferrer">Conferir endereço no site oficial do Senac Minas ↗</a></p></div>
 <iframe class="senac-map" title="Mapa da unidade Senac em Contagem, na Rua das Paineiras, 1300, Jardim Eldorado" src="https://www.google.com/maps?q=Senac+em+Contagem,+Rua+das+Paineiras,+1300,+Jardim+Eldorado,+Contagem+-+MG&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
 </div>
-<article class="ads-promo" aria-labelledby="ads-promo-title">
-<div><p class="promo-institution">Faculdade Senac de Tecnologia e Inovação</p><h3 id="ads-promo-title">Graduação em Análise e Desenvolvimento de Sistemas</h3><p>Formação em 2 anos e meio, com infraestrutura de ponta e laboratórios modernos para impulsionar seu futuro profissional.</p></div>
-<div><p class="promo-price">6x de R$ 400*</p><p class="promo-note">*Valor referente ao semestre, conforme o material de divulgação recebido. Consulte o Senac para confirmar valores, condições e vigência da oferta.</p><a class="promo-cta" href="https://mg.senac.br/web/guest/vestibular-continuo" target="_blank" rel="noopener noreferrer">Matricule-se agora ↗</a><p class="promo-contact">Informações: <a href="tel:+553130578600">(31) 3057-8600</a> · <a href="tel:+558007244440">0800 724 4440</a></p></div>
-</article>
 <h3>Contatos da unidade Senac Contagem</h3>
 <div class="senac-contacts">
 <article class="senac-contact"><h4>Dúvidas sobre cursos, matrículas e atendimento geral</h4><p><strong>E-mail:</strong> <a href="mailto:_centralcontagem@mg.senac.br">_centralcontagem@mg.senac.br</a></p><p><strong>Telefone:</strong></p><ul><li><a href="tel:+553130489800">(31) 3048-9800</a></li><li><a href="tel:+553130489801">(31) 3048-9801</a></li></ul></article>
@@ -1475,6 +1494,41 @@ filterFaq();
 const newsLightbox=document.getElementById('newsLightbox');
 const newsLightboxImage=document.getElementById('newsLightboxImage');
 const newsLightboxClose=document.getElementById('newsLightboxClose');
+const photoCarousel=document.getElementById('photoCarousel');
+const photoTrack=document.getElementById('photoTrack');
+const photoCards=[...photoTrack.querySelectorAll('.photo-card')];
+const photoSlideStatus=document.getElementById('photoSlideStatus');
+const photoPause=document.getElementById('photoPause');
+const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+let photoIndex=0;
+let photoPaused=reducedMotion.matches;
+let photoHovered=false;
+let photoFocused=false;
+function showPhoto(index){
+  photoIndex=(index+photoCards.length)%photoCards.length;
+  photoTrack.style.transform=`translateX(-${photoIndex*100}%)`;
+  photoSlideStatus.textContent=`${photoIndex+1} de ${photoCards.length}`;
+}
+function updatePhotoPauseButton(){
+  photoPause.textContent=photoPaused?'Retomar':'Pausar';
+  photoPause.setAttribute('aria-label',photoPaused?'Retomar troca automática':'Pausar troca automática');
+}
+document.getElementById('photoPrevious').addEventListener('click',()=>showPhoto(photoIndex-1));
+document.getElementById('photoNext').addEventListener('click',()=>showPhoto(photoIndex+1));
+photoPause.addEventListener('click',()=>{
+  photoPaused=!photoPaused;
+  updatePhotoPauseButton();
+});
+photoCarousel.addEventListener('mouseenter',()=>{photoHovered=true});
+photoCarousel.addEventListener('mouseleave',()=>{photoHovered=false});
+photoCarousel.addEventListener('focusin',()=>{photoFocused=true});
+photoCarousel.addEventListener('focusout',event=>{
+  if(!photoCarousel.contains(event.relatedTarget))photoFocused=false;
+});
+window.setInterval(()=>{
+  if(!photoPaused&&!photoHovered&&!photoFocused&&!document.hidden)showPhoto(photoIndex+1);
+},5000);
+updatePhotoPauseButton();
 document.querySelectorAll('.news-image-button').forEach(button=>{
   button.addEventListener('click',()=>{
     const image=button.querySelector('img');
