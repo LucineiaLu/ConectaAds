@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b48"/>
+      <stop offset="1" stop-color="#49338c"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#43d4d0"/>
+      <stop offset="1" stop-color="#3d80d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="110" cy="92" r="46" fill="#f5c94e" opacity=".9"/>
+  <path d="M0 355h800v95H0z" fill="#0b1232"/>
+  <path d="M239 87h324a18 18 0 0 1 18 18v193H221V105a18 18 0 0 1 18-18z" fill="#171d3b" stroke="#8f88ed" stroke-width="7"/>
+  <rect x="241" y="108" width="320" height="163" rx="7" fill="url(#screen)"/>
+  <path d="M241 211c51-47 88-42 132-5 44-55 96-52 188 13v52H241z" fill="#204e81" opacity=".8"/>
+  <path d="M241 236c55-42 108-37 152 4 50-31 112-32 168 3v28H241z" fill="#132f60"/>
+  <rect x="272" y="131" width="99" height="9" rx="4" fill="#fff" opacity=".86"/>
+  <rect x="272" y="150" width="69" height="7" rx="3" fill="#f8d36b"/>
+  <rect x="272" y="167" width="130" height="7" rx="3" fill="#fff" opacity=".7"/>
+  <path d="M201 306h400l35 28H166z" fill="#d4dcf2"/>
+  <path d="M362 310h83l14 12H348z" fill="#8f95b2"/>
+  <g transform="rotate(-13 580 324)">
+    <path d="M507 311c4-21 19-37 39-39l77-8c20-2 39 10 46 29l14 39c5 14-6 29-21 30l-31 1c-12 0-22-6-28-15l-7-10-46 5-6 12c-5 10-15 17-27 18l-29 2c-15 1-26-12-23-26z" fill="#ec8fc4" stroke="#fff" stroke-width="5"/>
+    <path d="M548 296v29m-15-14h30" stroke="#553271" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="626" cy="296" r="6" fill="#553271"/>
+    <circle cx="646" cy="313" r="6" fill="#553271"/>
+  </g>
+  <rect x="654" y="91" width="24" height="24" rx="4" fill="#ed8fc5"/>
+  <rect x="692" y="129" width="16" height="16" rx="3" fill="#f5c94e"/>
+  <rect x="128" y="178" width="20" height="20" rx="4" fill="#46d6c8"/>
+  <path d="M692 225l9 18 20 3-15 14 4 20-18-10-18 10 4-20-15-14 20-3z" fill="#f5c94e" opacity=".9"/>
+</svg>
